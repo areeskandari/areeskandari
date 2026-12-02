@@ -18,7 +18,6 @@ I build AI products and companies. My background spans AI, signal processing, mu
 - **[Dastyar.io](https://dastyar.io)** - CEO. An AI productivity browser extension, 4+ years in, now moving toward an agentic version.
 - **[Hooshang.ai](https://hooshang.ai)** - Co-founder. A Persian-language AI platform, since 2024.
 - **[Professor Eskandari](https://eskandari.prof)** - My Persian-language education brand and personal site.
-- **Null Agency** - Digital agency, currently selective projects only.
 
 ## Open source
 
