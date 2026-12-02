@@ -20,6 +20,12 @@ I build AI products and companies. My background spans AI, signal processing, mu
 - **[Professor Eskandari](https://eskandari.prof)** - My Persian-language education brand and personal site.
 - **Null Agency** - Digital agency, currently selective projects only.
 
+## Open source
+
+- **[Dastkhat](https://github.com/dastyar-io/dastkhat-font)** - A free Persian font family forked from Vazirmatn, with square, diamond and bar dot variants.
+- **[Iran Open Privacy](https://github.com/IranOpenPrivacy/iran-open-privacy)** - An open, community-run privacy standard and verification program for Iranian digital products.
+- **[Dastkhat browser extension](https://github.com/dastyar-io/dastkhat-browser-extension)** - Brings the font to Persian readers in the browser.
+
 ## Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -29,21 +35,6 @@ I build AI products and companies. My background spans AI, signal processing, mu
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-
-## Selected open projects
-
-- [artradar.app](https://github.com/areeskandari/artradar.app)
-- [fastresume.work](https://github.com/areeskandari/fastresume.work)
-- [jalase](https://github.com/areeskandari/jalase)
-- [changeit](https://github.com/areeskandari/changeit)
-- [perosnal-news-reader](https://github.com/areeskandari/perosnal-news-reader)
-
-## Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=areeskandari&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areeskandari&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ## Get in touch
 
